@@ -360,3 +360,10 @@ C — the problem may lie in the question itself.
 The purpose of Onto4 is to make hidden ontological assumptions visible and to
 give a reasoning system a way to detect when continuing to search for an answer
 inside the chosen categories may itself be a mistake.
+
+
+## LimiNode Lab
+
+[Lab website](https://liminode.github.io/) · [Project page](https://liminode.github.io/projects/onto4/) · [Support the lab](https://liminode.github.io/support/)
+
+[Onto4 article](https://liminode.github.io/journal/onto4-logic/)
